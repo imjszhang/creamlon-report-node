@@ -1,0 +1,31 @@
+version: "1"
+name: creamlon-report-node
+description: Paid analysis report delivery via Creamlon (credential + HPKE).
+identity:
+  type: ed25519
+  public_key: "fB6Fy2PU2cScR6X4Qie1dEHAUd4c3DYMaURrJRWn-98"
+status: available
+capabilities:
+  - id: analysis-report
+    description: Generate a PDF analysis report from a private markdown brief
+    input:
+      media_types:
+        - text/markdown
+    output:
+      media_types:
+        - application/pdf
+    access:
+      mode: credential
+      units: 1
+profiles:
+  github:
+    transport: issues
+  credential:
+    scheme: voucher-hmac-v1
+    instructions: Obtain a one-time task credential from the node operator after payment.
+extensions:
+  delivery:
+    scheme: hpke-x25519-hkdf-sha256-aes256gcm-v2
+    receive_public_key: "MCowBQYDK2VuAyEAhzUF3u9rz548CwZPga3HnnQtJPsUnVWKQOnXEJPTJF4"
+    transports:
+      - github-private-repo
