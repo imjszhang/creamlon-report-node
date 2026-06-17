@@ -1,1 +1,2 @@
 # Creamlon credential redemptions (append-only, one JSON object per line)
+{"version":"1","request_id":"dbd01cf7-8184-48e3-903c-372a17385221","credential_id":"GpEkZWmXOiX-rK_N","credential_digest":"sha256:d1ca4d6c40b5d7f18ae1e40767e30ce083d7dc82794e99b6c738f8204feca4c1","task_intent_digest":"sha256:eaf536558ff65807fe8f49b8c6e9ec8ccd62e682c8635b42740287cde5d9ec32","capability_id":"analysis-report","redeemed_at":"2026-06-17T14:14:37.107Z"}
